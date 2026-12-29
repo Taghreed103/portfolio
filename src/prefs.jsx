@@ -17,7 +17,7 @@ export function PrefsProvider({ children }) {
     const root = document.documentElement
     root.lang = lang
     root.dir = lang === 'ar' ? 'rtl' : 'ltr'
-    document.title = lang === 'ar' ? 'تغريد سعيد | مصممة UI/UX' : 'Taghreed Said | UI/UX Designer'
+    document.title = lang === 'ar' ? 'تغريد سعيد | Product Designer' : 'Taghreed Said | Product Designer'
   }, [lang])
 
   useEffect(() => { document.documentElement.dataset.theme = theme }, [theme])

@@ -8,6 +8,14 @@
 
 </div>
 
+## 📸 Screenshots
+
+![Portfolio hero section](docs/screenshots/hero.jpg)
+
+| Case studies | Development projects |
+| :---: | :---: |
+| ![Behance case studies](docs/screenshots/case-studies.jpg) | ![Development projects with source code and live demo links](docs/screenshots/projects.jpg) |
+
 ## 🎯 The problem
 
 My case studies live on Behance, my code on GitHub and my mentorship sessions on Monsters Gate. Recruiters and clients had no single place to see all of it.

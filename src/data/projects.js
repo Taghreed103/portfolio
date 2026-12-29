@@ -5,6 +5,17 @@ const PAGES = 'https://taghreed103.github.io/'
 
 export const githubProjects = [
   {
+    title: { en: 'Iqra Academy', ar: 'أكاديمية اقرأ' },
+    desc: {
+      en: 'Online Quran lesson booking: teacher profiles, booking calendar, Quran reader with recitations, student accounts and an admin dashboard.',
+      ar: 'حجز حصص قرآن أونلاين: صفحات المعلمين، تقويم الحجز، المصحف مع التلاوات، حسابات الطلاب ولوحة تحكم للإدارة.',
+    },
+    tags: ['React', 'Tailwind', 'Supabase'],
+    repo: GH + 'iqra-academy',
+    live: 'https://iqra-academy-one.vercel.app',
+    image: 'projects/iqra.webp',
+  },
+  {
     title: { en: 'FreshCart E-commerce', ar: 'متجر FreshCart' },
     desc: {
       en: 'Full e-commerce store with products, categories, brands, cart, wishlist, orders, payments and login with credentials or GitHub.',
@@ -65,6 +76,16 @@ export const githubProjects = [
 const BE_COVER = 'https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/'
 
 export const behanceProjects = [
+  {
+    title: { en: 'Iqra Academy', ar: 'أكاديمية اقرأ' },
+    desc: {
+      en: 'A bilingual platform for booking Quran lessons, designed and built end to end: 34 interview questions, 3 personas, 35+ wireframes and 44 screens in Arabic/English and light/dark.',
+      ar: 'منصة ثنائية اللغة لحجز حصص القرآن، من البحث للتصميم للتنفيذ: 34 سؤال مقابلة، و3 personas، وأكثر من 35 wireframe، و44 شاشة بالعربي والإنجليزي وبالوضعين الفاتح والداكن.',
+    },
+    tags: ['Web', 'Education', 'AR/EN'],
+    url: 'https://www.behance.net/gallery/259383757/-Iqra-Academy-UXUI-Case-Study',
+    image: 'https://mir-s3-cdn-cf.behance.net/project_modules/1400/88d55f259383757.6b109452a41bb.jpg',
+  },
   {
     title: { en: 'Saydaliyati Medical App', ar: 'تطبيق صيدليتي الطبي' },
     desc: {

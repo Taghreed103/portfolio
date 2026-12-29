@@ -7,8 +7,8 @@ export const githubProjects = [
   {
     title: { en: 'Iqra Academy', ar: 'أكاديمية اقرأ' },
     desc: {
-      en: 'Online Quran lesson booking: teacher profiles, booking calendar, Quran reader with recitations, student accounts and an admin dashboard.',
-      ar: 'حجز حصص قرآن أونلاين: صفحات المعلمين، تقويم الحجز، المصحف مع التلاوات، حسابات الطلاب ولوحة تحكم للإدارة.',
+      en: 'Responsive booking site for Quran lessons: teacher profiles, booking calendar, Quran reader with recitations, student accounts and an admin dashboard.',
+      ar: 'موقع متجاوب مع الموبايل لحجز حصص القرآن: صفحات المعلمين، تقويم الحجز، المصحف مع التلاوات، حسابات الطلاب ولوحة تحكم للإدارة.',
     },
     tags: ['React', 'Tailwind', 'Supabase'],
     repo: GH + 'iqra-academy',
@@ -79,8 +79,8 @@ export const behanceProjects = [
   {
     title: { en: 'Iqra Academy', ar: 'أكاديمية اقرأ' },
     desc: {
-      en: 'A bilingual platform for booking Quran lessons, designed and built end to end: 34 interview questions, 3 personas, 35+ wireframes and 44 screens in Arabic/English and light/dark.',
-      ar: 'منصة ثنائية اللغة لحجز حصص القرآن، من البحث للتصميم للتنفيذ: 34 سؤال مقابلة، و3 personas، وأكثر من 35 wireframe، و44 شاشة بالعربي والإنجليزي وبالوضعين الفاتح والداكن.',
+      en: 'A bilingual platform for booking Quran lessons, designed and built end to end: 5 user interviews, 35+ wireframes, 44 responsive screens (each in Arabic/English and light/dark, 176 in total) and testing with 3 users that led to a full Quran page.',
+      ar: 'منصة ثنائية اللغة لحجز حصص القرآن، من البحث للتصميم للتنفيذ: مقابلات مع 5 مستخدمين، وأكثر من 35 wireframe، و44 شاشة متجاوبة (كل شاشة بالعربي والإنجليزي وبالوضعين الفاتح والداكن، بإجمالي 176)، واختبار مع 3 مستخدمين نتج عنه صفحة كاملة للمصحف.',
     },
     tags: ['Web', 'Education', 'AR/EN'],
     url: 'https://www.behance.net/gallery/259383757/-Iqra-Academy-UXUI-Case-Study',

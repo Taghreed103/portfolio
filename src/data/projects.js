@@ -79,8 +79,8 @@ export const behanceProjects = [
   {
     title: { en: 'Iqra Academy', ar: 'أكاديمية اقرأ' },
     desc: {
-      en: 'A bilingual platform for booking Quran lessons, designed and built end to end: 5 user interviews, 35+ wireframes, 44 responsive screens (each in Arabic/English and light/dark, 176 in total) and testing with 6 people that led to a full Quran page.',
-      ar: 'منصة ثنائية اللغة لحجز حصص القرآن، من البحث للتصميم للتنفيذ: مقابلات مع 5 مستخدمين، وأكثر من 35 wireframe، و44 شاشة متجاوبة (كل شاشة بالعربي والإنجليزي وبالوضعين الفاتح والداكن، بإجمالي 176)، وتجربة مع 6 أشخاص نتج عنها صفحة كاملة للمصحف.',
+      en: 'A bilingual platform for booking Quran lessons, designed and built end to end: 5 user interviews, 35+ wireframes, 44 responsive screens (each in Arabic/English and light/dark, 176 in total) and testing with 6 people. Decisions along the way: a free trial kept separate from payment, a full teachers page and a full Quran reader.',
+      ar: 'منصة ثنائية اللغة لحجز حصص القرآن، من البحث للتصميم للتنفيذ: مقابلات مع 5 مستخدمين، وأكثر من 35 wireframe، و44 شاشة متجاوبة (كل شاشة بالعربي والإنجليزي وبالوضعين الفاتح والداكن، بإجمالي 176)، وتجربة مع 6 أشخاص. ومن القرارات اللي أخدتها: فصل الحصة المجانية عن الدفع، وصفحة كاملة للمعلمين، ومصحف كامل للقراءة والاستماع.',
     },
     tags: ['Web', 'Education', 'AR/EN'],
     url: 'https://www.behance.net/gallery/259383757/-Iqra-Academy-UXUI-Case-Study',
@@ -89,12 +89,12 @@ export const behanceProjects = [
   {
     title: { en: 'Saydaliyati Medical App', ar: 'تطبيق صيدليتي الطبي' },
     desc: {
-      en: 'Saydality, an Arabic-first pharmacy app that reminds users of their medicine schedule. A full UI/UX case study designed in Figma over 6 weeks.',
-      ar: 'صيدليتي، تطبيق صيدلية عربي يذكّر المستخدم بمواعيد أدويته. دراسة حالة UI/UX كاملة صُممت على Figma خلال 6 أسابيع.',
+      en: 'Saydality, an Arabic-first pharmacy app that reminds users of their medicine schedule. A full UI/UX case study designed in Figma in one month (Apr–May 2026).',
+      ar: 'صيدليتي، تطبيق صيدلية عربي يذكّر المستخدم بمواعيد أدويته. دراسة حالة UI/UX كاملة صُممت على Figma في شهر واحد (أبريل–مايو 2026).',
     },
     tags: ['Mobile', 'Health', 'Arabic UI'],
     url: 'https://www.behance.net/gallery/253656695/-Medical-app',
-    image: BE_COVER + '57f95c253656695.Y3JvcCwzNDI4LDI2ODIsNDQxLDA.png',
+    image: BE_COVER + 'e133e0253656695.Y3JvcCwzNDI4LDI2ODIsNDQxLDA.jpg',
     fallback: 'projects/behance-saydality.webp',
   },
   {
